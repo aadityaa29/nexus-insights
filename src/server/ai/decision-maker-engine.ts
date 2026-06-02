@@ -1,5 +1,5 @@
 import { generateContent } from "./ai-client";
-
+import { ai } from "./gemini";
 import { Lead } from "@/src/types/lead";
 
 import {
